@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <!-- Segurança: só roda script e estilo do próprio site. Caminhos absolutos: esta página aparece em qualquer endereço. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="robots" content="noindex">
+  <title>Página não encontrada · Barbearia Vitor Sousa</title>
+  <meta name="theme-color" content="#0e0e0e">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <script src="/assets/js/tema-inicial.js"></script>
+  <link rel="stylesheet" href="/assets/css/fontes.css">
+  <link rel="stylesheet" href="/assets/css/tokens.css">
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <style>
+    .nao-achei { min-height: 100svh; display: grid; place-items: center; padding: 48px max(20px, env(safe-area-inset-left, 0px)); background: var(--fundo); color: var(--tinta); text-align: center; }
+    .nao-achei__caixa { display: grid; justify-items: center; gap: 18px; max-width: 34rem; }
+    .nao-achei__logo { display: grid; place-items: center; width: 92px; height: 92px; border-radius: 50%; background: #0b0b0b; box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .12), 0 20px 50px -20px rgba(0, 0, 0, .5); }
+    .nao-achei__logo { overflow: hidden; }
+    .nao-achei__logo img { display: block; width: auto; height: 54px; max-width: none; transform: translateX(3%); }
+    .nao-achei__num { font: 900 clamp(64px, 16vw, 132px)/.9 var(--font-titulo); letter-spacing: -.05em; color: transparent; -webkit-text-stroke: 1.5px var(--tinta); }
+    .nao-achei h1 { font: 800 clamp(24px, 4vw, 34px)/1.15 var(--font-titulo); letter-spacing: -.03em; text-wrap: balance; margin: 0; }
+    .nao-achei p { font: 500 16px/1.55 var(--font-texto); color: var(--tinta-2); margin: 0; text-wrap: pretty; }
+    .nao-achei__acoes { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 8px; }
+  </style>
+</head>
+<body>
+  <main class="nao-achei">
+    <div class="nao-achei__caixa">
+      <span class="nao-achei__logo" aria-hidden="true"><img src="/assets/img/logo.svg" alt=""></span>
+      <p class="sobretitulo">Barbearia Vitor Sousa</p>
+      <span class="nao-achei__num" aria-hidden="true">404</span>
+      <h1>Essa página não existe.</h1>
+      <p>O endereço pode ter mudado ou ter sido digitado errado. A agenda e os serviços continuam no mesmo lugar.</p>
+      <div class="nao-achei__acoes">
+        <a class="btn btn--principal" href="/#agenda">Agendar horário</a>
+        <a class="btn btn--linha" href="/">Ir para o início</a>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

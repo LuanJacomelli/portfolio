@@ -1,0 +1,134 @@
+/* ==========================================================================
+   Tokens — Design System "Smart Compass - Padrão"
+   Estrutura, papéis de token, raios, fontes e movimento do design system.
+   Paleta adaptada a pedido para preto, cinza e branco: o papel "acento"
+   (antes o amarelo da marca) vira branco no escuro e preto no claro.
+   Totalmente monocromático: status e erros se distinguem por forma e texto.
+   Acrescentados: tokens de vidro, do poste e medidas de página.
+   ========================================================================== */
+
+:root,
+[data-theme="claro"] {
+  --cinza-escuro: #1f1f1f;
+  --cinza-claro: #f2f2f2;
+  --casca: #e8e8e8;
+  --fundo: #f2f2f2;
+  --superficie: #ffffff;
+  --superficie-2: #fafafa;
+  --borda: #e3e3e3;
+  --borda-forte: #cfcfcf;
+  --tinta: #1a1a1a;
+  --tinta-2: #5f5f5f;
+  --tinta-3: #858585;
+  --acento: #141414;         /* destaque: preto no claro */
+  --acento-tinta: #141414;   /* texto e traço fino de destaque */
+  --acento-fraco: #e4e4e4;   /* anel de foco do campo */
+  --acento-rgb: 20, 20, 20;  /* base dos brilhos e ondas */
+  --sobre-acento: #ffffff;   /* texto sobre o destaque */
+  --bom: #141414;           /* status sem cor: a diferença vem da forma e do texto */
+  --atencao: #5f5f5f;
+  --critico: #141414;
+  --pessoa-fundo: #1f1f1f;
+  --campo-fundo: #fafafa;
+  --progresso-inicio: #8a8a8a;
+  --poste-fundo: #ffffff;
+  --poste-faixa: #141414;
+  --poste-borda: #141414;
+  --veu: rgba(10, 10, 10, 0.55);
+  --sombra: 0 1px 2px rgba(0, 0, 0, .05);
+  --sombra-alta: 0 12px 32px rgba(0, 0, 0, .14);
+  --painel-sombra: 0 1px 2px rgba(0, 0, 0, .04), 0 14px 30px -22px rgba(0, 0, 0, .28);
+  --painel: var(--superficie);
+
+  /* Vidro (liquid glass) — só no que flutua */
+  --vidro-fundo: rgba(255, 255, 255, .62);
+  --vidro-borda: rgba(20, 20, 20, .10);
+  --vidro-reflexo: rgba(255, 255, 255, .75);
+  --vidro-sombra: 0 10px 30px -14px rgba(0, 0, 0, .22);
+
+  /* Brilho: o claro não ganha luz */
+  --brilho-acento: none;
+  --brilho-bom: none;
+  color-scheme: light;
+}
+
+[data-theme="escuro"] {
+  --cinza-escuro: #1f1f1f;
+  --casca: #080808;
+  --fundo: #0e0e0e;
+  --superficie: #161616;
+  --superficie-2: #1d1d1d;
+  --borda: #252525;
+  --borda-forte: #333333;
+  --tinta: #f2f2f2;
+  --tinta-2: #b0b0b0;
+  --tinta-3: #8a8a8a;
+  --acento: #f2f2f2;         /* destaque: branco no escuro */
+  --acento-tinta: #ffffff;
+  --acento-fraco: #2e2e2e;
+  --acento-rgb: 255, 255, 255;
+  --sobre-acento: #111111;
+  --bom: #f2f2f2;
+  --atencao: #b0b0b0;
+  --critico: #f2f2f2;
+  --pessoa-fundo: #262626;
+  --campo-fundo: #121212;
+  --progresso-inicio: #5c5c5c;
+  --poste-fundo: #141414;
+  --poste-faixa: #f2f2f2;
+  --poste-borda: #f2f2f2;
+  --veu: rgba(4, 4, 4, 0.72);
+  --sombra: 0 1px 2px rgba(0, 0, 0, .35);
+  --sombra-alta: 0 16px 40px rgba(0, 0, 0, .6);
+  --painel-sombra: inset 0 1px 0 rgba(255, 255, 255, .045), 0 1px 2px rgba(0, 0, 0, .5), 0 18px 36px -24px rgba(0, 0, 0, .9);
+  --painel: linear-gradient(180deg, rgba(255, 255, 255, .035), rgba(255, 255, 255, 0) 140px), var(--superficie);
+
+  --vidro-fundo: rgba(20, 20, 20, .55);
+  --vidro-borda: rgba(255, 255, 255, .08);
+  --vidro-reflexo: rgba(255, 255, 255, .07);
+  --vidro-sombra: 0 14px 36px -16px rgba(0, 0, 0, .75);
+
+  --brilho-acento: 0 0 10px rgba(255, 255, 255, .35);
+  --brilho-bom: 0 0 10px rgba(255, 255, 255, .35);
+  color-scheme: dark;
+}
+
+:root {
+  /* Espaço */
+  --espaco: 20px;
+  --espaco-cartao: 22px;
+  --espaco-topo: 30px;
+  --espaco-pe: 60px;
+  --margem-celular: 16px;
+  --largura-max: 1440px;
+  --container: 1328px;
+  --secao: clamp(84px, 11vw, 148px);
+
+  /* Raio */
+  --raio-pequeno: 10px;
+  --raio-controle: 11px;
+  --raio-icone: 12px;
+  --raio: 16px;
+  --raio-painel: 18px;
+  --raio-moldura: 22px;
+  --raio-pilula: 999px;
+
+  /* Tipografia */
+  --font-titulo: 'Unbounded', 'Arial Black', system-ui, sans-serif;
+  --font-texto: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --text-corpo: 400 15px/1.5 var(--font-texto);
+  --text-titulo-cartao: 600 16px/1.4 var(--font-texto);
+  --text-rotulo-campo: 600 13px/1.4 var(--font-texto);
+  --text-sobretitulo: 600 12px/1.4 var(--font-texto);
+  --text-pilula: 600 12.5px/1.4 var(--font-texto);
+  --text-legenda: 400 12.5px/1.4 var(--font-texto);
+
+  /* Movimento */
+  --t: 220ms;
+  --curva: cubic-bezier(.4, 0, .2, 1);
+  --curva-saida: cubic-bezier(.2, .8, .2, 1);
+}
+
+@media (max-width: 760px) {
+  :root { --raio-moldura: 18px; }
+}
